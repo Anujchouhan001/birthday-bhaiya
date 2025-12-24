@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎂 Happy Birthday Bhaiya! 🎉</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="cake-loader">
+            <div class="cake">🎂</div>
+            <p>Loading Birthday Wishes...</p>
+        </div>
+    </div>
+
+    <!-- Confetti Container -->
+    <div class="confetti-container" id="confetti"></div>
+    
+    <!-- Floating Balloons -->
+    <div class="balloons">
+        <div class="balloon" style="--delay: 0s; --color: #ff6b6b;">🎈</div>
+        <div class="balloon" style="--delay: 0.5s; --color: #4ecdc4;">🎈</div>
+        <div class="balloon" style="--delay: 1s; --color: #ffe66d;">🎈</div>
+        <div class="balloon" style="--delay: 1.5s; --color: #95e1d3;">🎈</div>
+        <div class="balloon" style="--delay: 2s; --color: #f38181;">🎈</div>
+        <div class="balloon" style="--delay: 2.5s; --color: #aa96da;">🎈</div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="sparkle-text">
+                <span class="happy">Happy</span>
+                <span class="birthday">Birthday</span>
+            </div>
+            <h1 class="name-glow">Dear Bhaiya! 💖</h1>
+            <p class="tagline">|| अंतः अस्ति प्रारंभ || - The end is the beginning</p>
+            <div class="cake-container">
+                <div class="birthday-cake">
+                    <div class="candles">
+                        <div class="candle"><div class="flame"></div></div>
+                        <div class="candle"><div class="flame"></div></div>
+                        <div class="candle"><div class="flame"></div></div>
+                    </div>
+                    <div class="cake-top"></div>
+                    <div class="cake-middle"></div>
+                    <div class="cake-bottom"></div>
+                </div>
+            </div>
+            <a href="#gallery" class="scroll-btn">
+                <span>View Memories</span>
+                <div class="scroll-arrow">↓</div>
+            </a>
+        </div>
+        <div class="hero-particles"></div>
+    </section>
+
+    <!-- Message Section -->
+    <section class="message-section" id="message">
+        <div class="message-container">
+            <div class="message-card">
+                <div class="card-glow"></div>
+                <h2>🌟 A Special Message For You 🌟</h2>
+                <p class="message-text">
+                    On this beautiful day, I want to celebrate YOU - the amazing person you are! 
+                    Your smile lights up every room, your kindness touches every heart, 
+                    and your spirit inspires everyone around you.
+                </p>
+                <p class="message-text">
+                    May this birthday bring you endless joy, wonderful surprises, 
+                    and all the happiness your heart can hold. Here's to another year 
+                    of adventures, laughter, and beautiful memories! 🎊
+                </p>
+                <div class="signature">
+                    With all my love ❤️<br>
+                    <span class="from">Your Sibling</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery Section -->
+    <section class="gallery-section" id="gallery">
+        <div class="section-header">
+            <h2 class="section-title">
+                <span class="title-decorator">✨</span>
+                Precious Memories
+                <span class="title-decorator">✨</span>
+            </h2>
+            <p class="section-subtitle">A journey through beautiful moments</p>
+        </div>
+        
+        <div class="gallery-container">
+            <div class="gallery-grid">
+                <div class="gallery-item large" data-caption="The Adventurer - Capturing sunsets and dreams">
+                    <img src="images/photo1.png" alt="Sunset vibes">
+                    <div class="gallery-overlay">
+                        <span class="overlay-text">🌅 Golden Hour Magic</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-caption="On the Road - Exploring new paths">
+                    <img src="images/photo2.png" alt="Road trip">
+                    <div class="gallery-overlay">
+                        <span class="overlay-text">🛤️ The Explorer</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-caption="Mountain Soul - Touching the clouds">
+                    <img src="images/photo3.png" alt="Mountain adventure">
+                    <div class="gallery-overlay">
+                        <span class="overlay-text">🏔️ Peak Moments</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-caption="Festival Vibes - Celebrating life">
+                    <img src="images/photo4.png" alt="Festival celebration">
+                    <div class="gallery-overlay">
+                        <span class="overlay-text">🎊 Festival Spirit</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-caption="Chill Mode - Living the good life">
+                    <img src="images/photo5.png" alt="Relaxing moment">
+                    <div class="gallery-overlay">
+                        <span class="overlay-text">☕ Good Vibes</span>
+                    </div>
+                </div>
+                <div class="gallery-item large" data-caption="Style Icon - Always looking sharp">
+                    <img src="images/photo6.png" alt="Party look">
+                    <div class="gallery-overlay">
+                        <span class="overlay-text">🌟 Star of the Night</span>
+                    </div>
+                </div>
+                <div class="gallery-item wide" data-caption="Diwali Celebrations - Spreading light">
+                    <img src="images/photo7.png" alt="Diwali celebration">
+                    <div class="gallery-overlay">
+                        <span class="overlay-text">🪔 Festival of Lights</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slideshow Section -->
+    <section class="slideshow-section" id="slideshow">
+        <div class="slideshow-container">
+            <h2 class="slideshow-title">🎬 Memory Lane 🎬</h2>
+            <div class="slideshow">
+                <div class="slide active">
+                    <img src="images/photo1.png" alt="Memory 1">
+                </div>
+                <div class="slide">
+                    <img src="images/photo2.png" alt="Memory 2">
+                </div>
+                <div class="slide">
+                    <img src="images/photo3.png" alt="Memory 3">
+                </div>
+                <div class="slide">
+                    <img src="images/photo4.png" alt="Memory 4">
+                </div>
+                <div class="slide">
+                    <img src="images/photo5.png" alt="Memory 5">
+                </div>
+                <div class="slide">
+                    <img src="images/photo6.png" alt="Memory 6">
+                </div>
+                <div class="slide">
+                    <img src="images/photo7.png" alt="Memory 7">
+                </div>
+            </div>
+            <div class="slideshow-controls">
+                <button class="prev-btn" onclick="changeSlide(-1)">❮</button>
+                <div class="slide-dots"></div>
+                <button class="next-btn" onclick="changeSlide(1)">❯</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wishes Section -->
+    <section class="wishes-section" id="wishes">
+        <div class="wishes-container">
+            <h2 class="wishes-title">🎁 Birthday Wishes 🎁</h2>
+            <div class="wishes-grid">
+                <div class="wish-card">
+                    <div class="wish-icon">🌟</div>
+                    <p>May success follow you in everything you do!</p>
+                </div>
+                <div class="wish-card">
+                    <div class="wish-icon">💪</div>
+                    <p>Stay strong, stay healthy, stay amazing!</p>
+                </div>
+                <div class="wish-card">
+                    <div class="wish-icon">🎯</div>
+                    <p>May all your dreams come true this year!</p>
+                </div>
+                <div class="wish-card">
+                    <div class="wish-icon">❤️</div>
+                    <p>Wishing you love, laughter & happiness always!</p>
+                </div>
+                <div class="wish-card">
+                    <div class="wish-icon">🚀</div>
+                    <p>Keep reaching for the stars, you're unstoppable!</p>
+                </div>
+                <div class="wish-card">
+                    <div class="wish-icon">🎉</div>
+                    <p>Party hard today, you deserve the best!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-cake">🎂</div>
+            <h3>Happy Birthday Once Again!</h3>
+            <p class="footer-quote">"Not just a year older, but a year better, wiser, and more amazing!"</p>
+            <div class="footer-hearts">
+                <span>💖</span><span>💖</span><span>💖</span><span>💖</span><span>💖</span>
+            </div>
+            <p class="made-with">Made with ❤️ for my amazing Bhaiya</p>
+            <p class="year">🎊 December 25, 2025 🎊</p>
+        </div>
+        <div class="fireworks" id="fireworks"></div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-img" id="lightbox-img" src="" alt="">
+        <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+
+    <!-- Background Music Button -->
+    <button class="music-btn" id="musicBtn" onclick="toggleMusic()">
+        <span class="music-icon">🎵</span>
+    </button>
+    <audio id="bgMusic" loop>
+        <source src="https://www.soundjay.com/misc/sounds/bell-ringing-05.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
